@@ -1,0 +1,3 @@
+method,baseline,collapse_count,collapsed_datasets
+few_shot,zero_shot,1,mrpc
+icr,zero_shot,3,cb;copa;mrpc

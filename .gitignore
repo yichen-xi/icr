@@ -1,0 +1,75 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.cache/
+models/
+data/
+outputs/
+*.pt
+*.pth
+*.safetensors
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# macOS and IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+auth.json
+credentials.json
+token.json
+secrets.json
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.gguf
+pytorch_model*.bin
+checkpoints/
+checkpoint-*/
+pretrained_models/
+
+# Runtime caches
+wandb/
+.cache/
+huggingface/
+hf_cache/
+transformers_cache/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.log

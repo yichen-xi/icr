@@ -1,0 +1,13 @@
+model_name: qwen2_5_7b
+model_path: models/Qwen2.5-7B
+pids_path: outputs/icr_paper_aligned/pids/qwen2_5_7b/pca_rank8/pids_rank8.safetensors
+router_path: outputs/icr_paper_aligned/router_ckpts/qwen2_5_7b/router_final.pt
+fewshot_pools: outputs/icr_full/splits/fewshot_pools.json
+encoder_name: models/all-MiniLM-L6-v2
+encoder_dim: 384
+router_hidden_dim: 1024
+rank: 8
+max_length: 2048
+fewshot_id_shots_per_label: 5
+fewshot_ood_shots_per_id_dataset: 3
+seed: 42
